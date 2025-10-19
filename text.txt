@@ -1,0 +1,27 @@
+simple-todo/
+├── index.html          # Main application file
+├── style.css           # Styling and responsive design
+├── script.js           # Application logic
+└── README.md          # This file
+
+ How to Use
+Adding Tasks
+Type your task in the input field
+
+Press Enter or click "Add Task"
+
+Managing Tasks
+Complete: Click the checkbox next to any task
+
+Delete: Click the "Delete" button that appears on hover
+
+Filter: Use the filter buttons (All/Pending/Completed)
+
+Clear: Remove all completed tasks at once
+
+Data Persistence
+All tasks automatically save to your browser
+
+Tasks remain after closing and reopening the browser
+
+No account or login required
